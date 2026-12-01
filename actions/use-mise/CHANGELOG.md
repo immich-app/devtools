@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.5](https://github.com/immich-app/devtools/compare/use-mise-action-v3.2.4...use-mise-action-v3.2.5) (2026-12-01)
+
+
+### Chores
+
+* **github-action:** update github-actions ([#2069](https://github.com/immich-app/devtools/issues/2069)) ([34937de](https://github.com/immich-app/devtools/commit/34937deabbdeb083d1d469abdd04b76a1bf2d80a))
+
 ## [3.2.4](https://github.com/immich-app/devtools/compare/use-mise-action-v3.2.3...use-mise-action-v3.2.4) (2026-12-01)
 
 
