@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.1](https://github.com/immich-app/devtools/compare/create-workflow-token-action-v3.1.0...create-workflow-token-action-v3.1.1) (2026-12-01)
+
+
+### Chores
+
+* **github-action:** update github-actions ([#2067](https://github.com/immich-app/devtools/issues/2067)) ([1d7680d](https://github.com/immich-app/devtools/commit/1d7680d1b2d2e28bae6f4116aad66f3ac7de712b))
+
 ## [3.1.0](https://github.com/immich-app/devtools/compare/create-workflow-token-action-v3.0.1...create-workflow-token-action-v3.1.0) (2026-11-03)
 
 
