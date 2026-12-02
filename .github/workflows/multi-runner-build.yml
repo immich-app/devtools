@@ -90,7 +90,7 @@ jobs:
           persist-credentials: false
           token: ${{ secrets.GITHUB_APP_TOKEN || github.token }}
 
-      - uses: immich-app/devtools/actions/image-build@7689e7899d8da24caac2cdbe518a8d89a738f90d # image-build-action-v0.1.11
+      - uses: immich-app/devtools/actions/image-build@e99ab1bf9f2529aecc714e4e7c9cbf4a215853ed # image-build-action-v0.1.12
         with:
           context: ${{ inputs.context }}
           dockerfile: ${{ inputs.dockerfile }}
