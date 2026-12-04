@@ -49,12 +49,10 @@ spec:
       configMaps:
         helmet:
           data:
-            # The bundled server/helmet.json policy in report-only mode, plus
-            # 'report-sample' because GlitchTip keeps little else to tell reports
-            # apart. Helmet's other headers are enforced regardless of reportOnly,
-            # so they are all switched off to leave the demo's behaviour unchanged.
             helmet.json: |
               {
+                "strictTransportSecurity": { "includeSubDomains": false },
+                "referrerPolicy": { "policy": "same-origin" },
                 "contentSecurityPolicy": {
                   "reportOnly": true,
                   "directives": {
@@ -72,7 +70,7 @@ spec:
                       "https://tiles.immich.cloud"
                     ],
                     "worker-src": ["'self'", "blob:"],
-                    "frame-src": ["'none'"],
+                    "frame-src": ["'self'"],
                     "object-src": ["'none'"],
                     "base-uri": ["'self'"],
                     "upgrade-insecure-requests": null,
@@ -82,8 +80,6 @@ spec:
                 "crossOriginOpenerPolicy": false,
                 "crossOriginResourcePolicy": false,
                 "originAgentCluster": false,
-                "referrerPolicy": false,
-                "strictTransportSecurity": false,
                 "xContentTypeOptions": false,
                 "xDnsPrefetchControl": false,
                 "xDownloadOptions": false,
