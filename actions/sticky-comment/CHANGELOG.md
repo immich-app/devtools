@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.1](https://github.com/immich-app/devtools/compare/sticky-comment-action-v1.1.0...sticky-comment-action-v1.1.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **sticky-comment:** rebuild dist with ncc 0.45.0 ([#2039](https://github.com/immich-app/devtools/issues/2039)) ([099aeb8](https://github.com/immich-app/devtools/commit/099aeb89c65b0bfaa8718dc69f48f7b8118eb09d))
+
+
+### Chores
+
+* **deps:** update dependency @vercel/ncc to ^0.45.0 ([#1924](https://github.com/immich-app/devtools/issues/1924)) ([0aac9bd](https://github.com/immich-app/devtools/commit/0aac9bd7a3b8dc2b789cebab59754d2ce4cddf17))
+* **main:** release sticky-comment-action 1.1.0 ([#1994](https://github.com/immich-app/devtools/issues/1994)) ([42d11b8](https://github.com/immich-app/devtools/commit/42d11b896076720f76e33ff91a6e33ab99d664cc))
+* **npm:** update dependency @types/node (24.19.1 → 24.19.2) ([#2036](https://github.com/immich-app/devtools/issues/2036)) ([b87375b](https://github.com/immich-app/devtools/commit/b87375b3c5095c7963dfd831a583a994164db13f))
+* **npm:** update dependency @types/node (24.19.2 → 24.19.4) ([#2063](https://github.com/immich-app/devtools/issues/2063)) ([3407b25](https://github.com/immich-app/devtools/commit/3407b251a72487b33e747f1e6d30785f0790ba2e))
+
 ## [1.1.0](https://github.com/immich-app/devtools/compare/sticky-comment-action-v1.0.0...sticky-comment-action-v1.1.0) (2026-12-01)
 
 
