@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.2](https://github.com/immich-app/devtools/compare/multi-runner-build-workflow-v4.1.1...multi-runner-build-workflow-v4.1.2) (2026-12-08)
+
+
+### Chores
+
+* **github-action:** update github-actions ([#2076](https://github.com/immich-app/devtools/issues/2076)) ([a119472](https://github.com/immich-app/devtools/commit/a1194721398a5a34065b5af74015e09d01e08cc4))
+
 ## [4.1.1](https://github.com/immich-app/devtools/compare/multi-runner-build-workflow-v4.1.0...multi-runner-build-workflow-v4.1.1) (2026-12-02)
 
 
