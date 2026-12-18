@@ -5,7 +5,7 @@ metadata:
   namespace: preview
 spec:
   instances: 1
-  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:14.18-0.3.0
+  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:14.18-0.4.3
   enableSuperuserAccess: true
   bootstrap:
     recovery:
