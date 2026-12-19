@@ -140,7 +140,7 @@ spec:
               if ($request_method = PUT) {
                 set $block_put 1;
               }
-              if ($uri ~ ^/api/(system-config|admin/config|users/me|admin/users/.*|users/profile-image|assets/.*/original|auth/change-password|uploads/.*)$) {
+              if ($uri ~* ^/api/(system-config|admin/config|users/me|admin/users/.*|users/profile-image|assets/.*/original|auth/change-password|uploads/.*)/?$) {
                 set $block_put "${block_put}1";
               }
               if ($block_put = 11) {
@@ -150,7 +150,7 @@ spec:
               if ($request_method = PATCH) {
                 set $block_patch 1;
               }
-              if ($uri ~ ^/api/(admin/config|users/me|admin/users/.*|uploads/.*)$) {
+              if ($uri ~* ^/api/(admin/config|users/me|admin/users/.*|uploads/.*)/?$) {
                 set $block_patch "${block_patch}1";
               }
               if ($block_patch = 11) {
@@ -160,7 +160,7 @@ spec:
               if ($request_method = POST) {
                 set $block_post 1;
               }
-              if ($uri ~ ^/api/(system-config|users/me|admin/maintenance|admin/users/.*|users/profile-image|assets|uploads|auth/change-password|admin/notifications/test-.*|admin/database-backups/.*|libraries|trash/empty)$) {
+              if ($uri ~* ^/api/(system-config|users/me|admin/maintenance|admin/users/.*|users/profile-image|assets|uploads|auth/change-password|admin/notifications/test-.*|admin/database-backups/.*|libraries|trash/empty)/?$) {
                 set $block_post "${block_post}1";
               }
               if ($block_post = 11) {
@@ -170,7 +170,7 @@ spec:
               if ($request_method = DELETE) {
                 set $block_delete 1;
               }
-              if ($uri ~ ^/api/(admin/users/.*|admin/database-backups)$) {
+              if ($uri ~* ^/api/(admin/users/.*|admin/database-backups)/?$) {
                 set $block_delete "${block_delete}1";
               }
               if ($block_delete = 11) {
@@ -180,7 +180,7 @@ spec:
               if ($request_method != GET) {
                 set $block_backups 1;
               }
-              if ($uri ~ ^/api/futo-backups/) {
+              if ($uri ~* ^/api/futo-backups/) {
                 set $block_backups "${block_backups}1";
               }
               if ($block_backups = 11) {
