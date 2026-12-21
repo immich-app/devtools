@@ -8,7 +8,7 @@ spec:
   interval: 10m
   url: oci://ghcr.io/fluxcd/flux-manifests
   ref:
-    digest: sha256:860793215982d8703f2b7e31d9637531729081edd198b12c73a5182d7f0aa267
+    digest: sha256:443d3afbda24dd5244aa912047ad456793b1c158201ce5f2f0d8f86ccfe4fe2b
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
