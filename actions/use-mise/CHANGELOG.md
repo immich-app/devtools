@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.2.6](https://github.com/immich-app/devtools/compare/use-mise-action-v3.2.5...use-mise-action-v3.2.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* **use-mise:** slow tool install ([#2095](https://github.com/immich-app/devtools/issues/2095)) ([a4b768c](https://github.com/immich-app/devtools/commit/a4b768cc5a0caa06c136f31c2c1994f840f57dcd))
+
+
+### Chores
+
+* **github-action:** update github-actions ([#2076](https://github.com/immich-app/devtools/issues/2076)) ([a119472](https://github.com/immich-app/devtools/commit/a1194721398a5a34065b5af74015e09d01e08cc4))
+* **github-action:** update github-actions ([#2091](https://github.com/immich-app/devtools/issues/2091)) ([d240cbc](https://github.com/immich-app/devtools/commit/d240cbc96ddd99390b2eca8882c874ad53ca7a48))
+
 ## [3.2.5](https://github.com/immich-app/devtools/compare/use-mise-action-v3.2.4...use-mise-action-v3.2.5) (2026-12-01)
 
 
