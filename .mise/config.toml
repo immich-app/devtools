@@ -1,6 +1,6 @@
 [tools]
 deno = "2.9.8"
-flux2 = "2.9.2"
+flux2 = "2.10.1"
 go = "1.27.4"
 "go:github.com/cloudnative-pg/cloudnative-pg/cmd/kubectl-cnpg" = "v1.30.2"
 "go:github.com/home-operations/flate/cmd/flate" = "v0.6.5"
